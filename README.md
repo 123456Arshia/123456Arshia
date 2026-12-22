@@ -6,15 +6,15 @@ Imagine you need 8 points to win and have one move left. You can take 5 points o
 
 [LinkedIn](https://www.linkedin.com/in/arshia-taghavinejad) · [All repositories](https://github.com/123456Arshia?tab=repositories)
 
-## Hidden Markov models in real time and in hindsight
+## Multi-agent reinforcement learning in Pac-Man
 
-I built [GlobeEyes HMM](https://github.com/123456Arshia/HMM_FIN), a C++ library for hidden Markov models. At step 10 in this example, a zero interrupts a string of ones. Did the hidden state change, or was that reading just noise?
+Two agents have 100 moves to catch a minimax-controlled Pac-Man on an unfamiliar map. I built a graph neural network that scores their moves as a pair. After the team learns to imitate an expert, does it still benefit from the expert’s guidance during reinforcement learning?
 
-[![Probability of hidden state 1 over 24 steps. At step 10, filtering gives 34.1% and smoothing gives 74.1%.](assets/state-estimates.svg)](https://github.com/123456Arshia/HMM_FIN/blob/main/results/trace.csv)
+[![Capture rates for ten matched training seeds. Continued guidance improved capture in every pair, from 38.23% to 63.00% on average.](assets/pacman-capture.svg)](https://github.com/123456Arshia/PacMan-Multi-Agent-RL/blob/main/results/horizon/by_seed.csv)
 
-With the first 10 observations, the model gives state 1 a **34.1%** probability (*filtering*). With all 24 observations, it revises the probability for **that same step** to **74.1%** (*smoothing*).
+Continued guidance raised the capture rate from **38.23% to 63.00%**. The gain held across **all 10 training seeds**. For each seed, I tested both policies on the same 2,400 starts across 12 held-out maps.
 
-[Technical report (PDF)](https://github.com/123456Arshia/HMM_FIN/blob/main/report/report.pdf) · [Example data](https://github.com/123456Arshia/HMM_FIN/blob/main/results/trace.csv) · [Reproduce the study](https://github.com/123456Arshia/HMM_FIN/blob/main/studies/README.md)
+[Code](https://github.com/123456Arshia/PacMan-Multi-Agent-RL) · [Research report (PDF)](https://github.com/123456Arshia/PacMan-Multi-Agent-RL/blob/main/docs/paper.pdf) · [Results by seed](https://github.com/123456Arshia/PacMan-Multi-Agent-RL/blob/main/results/horizon/by_seed.csv) · [Reproduction guide](https://github.com/123456Arshia/PacMan-Multi-Agent-RL/blob/main/docs/HORIZON.md)
 
 ## Selected experiments
 

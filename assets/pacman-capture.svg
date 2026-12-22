@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="260" viewBox="0 0 840 260" role="img" aria-labelledby="title desc">
+  <title id="title">Pac-Man capture rates by training seed</title>
+  <desc id="desc">Over ten matched seeds, capture within 100 moves rose from 38.23% with initial imitation alone to 63.00% with continued teacher guidance. All ten pairs improved. Each point represents 2,400 episodes on twelve held-out maps.</desc>
+  <!-- https://github.com/123456Arshia/PacMan-Multi-Agent-RL/blob/f8e99ac1de794e87fade9bc661df5930066f07d4/results/horizon/by_seed.csv (base and imitate) -->
+  <rect width="840" height="260" rx="14" fill="#101c2e"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#eef4fc">
+    <text x="25" y="34" font-size="22" font-weight="bold">Capture within 100 moves</text>
+    <path d="M608 24V236" stroke="#3c5068"/>
+    <g fill="#b6c9df" font-size="16">
+      <path d="M76 59.0H584" stroke="#32465f"/>
+      <text x="62" y="64.0" text-anchor="end">70%</text>
+      <path d="M76 89.0H584" stroke="#32465f"/>
+      <text x="62" y="94.0" text-anchor="end">60%</text>
+      <path d="M76 119.0H584" stroke="#32465f"/>
+      <text x="62" y="124.0" text-anchor="end">50%</text>
+      <path d="M76 149.0H584" stroke="#32465f"/>
+      <text x="62" y="154.0" text-anchor="end">40%</text>
+      <path d="M76 179.0H584" stroke="#32465f"/>
+      <text x="62" y="184.0" text-anchor="end">30%</text>
+      <path d="M76 209.0H584" stroke="#32465f"/>
+      <text x="62" y="214.0" text-anchor="end">20%</text>
+      <text x="96" y="239" text-anchor="middle">0</text>
+      <text x="148" y="239" text-anchor="middle">1</text>
+      <text x="200" y="239" text-anchor="middle">2</text>
+      <text x="252" y="239" text-anchor="middle">3</text>
+      <text x="304" y="239" text-anchor="middle">4</text>
+      <text x="356" y="239" text-anchor="middle">5</text>
+      <text x="408" y="239" text-anchor="middle">6</text>
+      <text x="460" y="239" text-anchor="middle">7</text>
+      <text x="512" y="239" text-anchor="middle">8</text>
+      <text x="564" y="239" text-anchor="middle">9</text>
+      <text x="24" y="239">Seed</text>
+    </g>
+    <path d="M96 121.75V77.5" stroke="#7192ae" stroke-width="3"/>
+    <circle cx="96" cy="77.5" r="7" fill="#5de4c4" stroke="#101c2e" stroke-width="2"/>
+    <path d="M96 113.75l8 8-8 8-8-8Z" fill="#ffbd79" stroke="#101c2e" stroke-width="2"/>
+    <path d="M148 176.0V91.0" stroke="#7192ae" stroke-width="3"/>
+    <circle cx="148" cy="91.0" r="7" fill="#5de4c4" stroke="#101c2e" stroke-width="2"/>
+    <path d="M148 168.0l8 8-8 8-8-8Z" fill="#ffbd79" stroke="#101c2e" stroke-width="2"/>
+    <path d="M200 115.25V77.625" stroke="#7192ae" stroke-width="3"/>
+    <circle cx="200" cy="77.625" r="7" fill="#5de4c4" stroke="#101c2e" stroke-width="2"/>
+    <path d="M200 107.25l8 8-8 8-8-8Z" fill="#ffbd79" stroke="#101c2e" stroke-width="2"/>
+    <path d="M252 172.375V77.25" stroke="#7192ae" stroke-width="3"/>
+    <circle cx="252" cy="77.25" r="7" fill="#5de4c4" stroke="#101c2e" stroke-width="2"/>
+    <path d="M252 164.375l8 8-8 8-8-8Z" fill="#ffbd79" stroke="#101c2e" stroke-width="2"/>
+    <path d="M304 140.625V83.875" stroke="#7192ae" stroke-width="3"/>
+    <circle cx="304" cy="83.875" r="7" fill="#5de4c4" stroke="#101c2e" stroke-width="2"/>
+    <path d="M304 132.625l8 8-8 8-8-8Z" fill="#ffbd79" stroke="#101c2e" stroke-width="2"/>
+    <path d="M356 106.625V77.375" stroke="#7192ae" stroke-width="3"/>
+    <circle cx="356" cy="77.375" r="7" fill="#5de4c4" stroke="#101c2e" stroke-width="2"/>
+    <path d="M356 98.625l8 8-8 8-8-8Z" fill="#ffbd79" stroke="#101c2e" stroke-width="2"/>
+    <path d="M408 180.875V79.875" stroke="#7192ae" stroke-width="3"/>
+    <circle cx="408" cy="79.875" r="7" fill="#5de4c4" stroke="#101c2e" stroke-width="2"/>
+    <path d="M408 172.875l8 8-8 8-8-8Z" fill="#ffbd79" stroke="#101c2e" stroke-width="2"/>
+    <path d="M460 203.375V78.625" stroke="#7192ae" stroke-width="3"/>
+    <circle cx="460" cy="78.625" r="7" fill="#5de4c4" stroke="#101c2e" stroke-width="2"/>
+    <path d="M460 195.375l8 8-8 8-8-8Z" fill="#ffbd79" stroke="#101c2e" stroke-width="2"/>
+    <path d="M512 160.875V75.125" stroke="#7192ae" stroke-width="3"/>
+    <circle cx="512" cy="75.125" r="7" fill="#5de4c4" stroke="#101c2e" stroke-width="2"/>
+    <path d="M512 152.875l8 8-8 8-8-8Z" fill="#ffbd79" stroke="#101c2e" stroke-width="2"/>
+    <path d="M564 165.25V81.875" stroke="#7192ae" stroke-width="3"/>
+    <circle cx="564" cy="81.875" r="7" fill="#5de4c4" stroke="#101c2e" stroke-width="2"/>
+    <path d="M564 157.25l8 8-8 8-8-8Z" fill="#ffbd79" stroke="#101c2e" stroke-width="2"/>
+    <text x="632" y="34" font-size="16" font-weight="bold" letter-spacing="1.6" fill="#b6c9df">MEAN CAPTURE</text>
+    <text x="630" y="92" font-weight="bold" font-size="41" fill="#5de4c4">63.00%</text>
+    <circle cx="639" cy="117" r="6" fill="#5de4c4"/>
+    <text x="655" y="123" font-size="18">Continued guidance</text>
+    <text x="630" y="187" font-weight="bold" font-size="41" fill="#ffbd79">38.23%</text>
+    <path d="M639 205l7 7-7 7-7-7Z" fill="#ffbd79"/>
+    <text x="655" y="218" font-size="18">Initial imitation only</text>
+  </g>
+</svg>
